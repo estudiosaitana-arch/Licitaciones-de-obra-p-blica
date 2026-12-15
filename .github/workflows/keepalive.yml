@@ -1,0 +1,25 @@
+# Evita que GitHub desactive los workflows programados tras 60 días sin commits.
+# Llama a la API "enable" de cada workflow programado (incluido este) una vez al mes.
+name: Mantener workflows activos
+
+on:
+  schedule:
+    - cron: '23 5 1 * *'   # día 1 de cada mes, 05:23 UTC
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reactivar workflows programados
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          for wf in actualizacion_diaria.yml keepalive.yml; do
+            gh api -X PUT "repos/$REPO/actions/workflows/$wf/enable"
+            echo "Workflow mantenido activo: $wf"
+          done
