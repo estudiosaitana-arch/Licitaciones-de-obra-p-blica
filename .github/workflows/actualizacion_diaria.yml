@@ -114,7 +114,24 @@ jobs:
             echo "::notice::No se envía correo: faltan los secretos GMAIL_USUARIO, GMAIL_CONTRASENA_APP o CORREO_DESTINO."
             enviar=false
           fi
+          # Aviso de feed parado: días laborables (L-V) transcurridos desde el dato más reciente leído.
+          reciente=$(grep -oP 'Periodo cubierto:.* a \K[0-9]{4}-[0-9]{2}-[0-9]{2}' resumen.txt || true)
+          atraso=0
+          if [ -n "$reciente" ]; then
+            dia="$reciente"; hoy=$(date +%F)
+            while [[ "$dia" < "$hoy" ]]; do
+              dia=$(date -d "$dia +1 day" +%F)
+              if [ "$(date -d "$dia" +%u)" -le 5 ]; then atraso=$((atraso+1)); fi
+            done
+          fi
+          echo "Dato más reciente: ${reciente:-ninguno} · Días laborables de atraso: $atraso"
+          aviso=false
+          if [ -z "$reciente" ] || [ "$atraso" -gt 2 ]; then aviso=true; fi
+          if [ -z "$USUARIO" ] || [ -z "$CLAVE" ] || [ -z "$DESTINO" ]; then aviso=false; fi
           {
+            echo "aviso=$aviso"
+            echo "reciente=${reciente:-sin datos}"
+            echo "atraso=$atraso"
             echo "nuevas=$nuevas"
             echo "cambios=$cambios"
             echo "enviar=$enviar"
@@ -136,3 +153,24 @@ jobs:
           subject: "Licitaciones de obra ${{ steps.novedades.outputs.fecha }}: ${{ steps.novedades.outputs.nuevas }} nuevas, ${{ steps.novedades.outputs.cambios }} con cambios"
           body: file://resumen.txt
           attachments: datos/licitaciones_en_plazo.xlsx
+
+      - name: Avisar de que el feed no se actualiza
+        # Se envía cada día mientras el dato más reciente tenga más de dos días laborables de antigüedad.
+        if: steps.novedades.outputs.aviso == 'true'
+        uses: dawidd6/action-send-mail@v22
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.GMAIL_USUARIO }}
+          password: ${{ secrets.GMAIL_CONTRASENA_APP }}
+          from: Licitaciones de obra <${{ secrets.GMAIL_USUARIO }}>
+          to: ${{ secrets.CORREO_DESTINO }}
+          subject: "AVISO licitaciones: feed sin datos nuevos (último: ${{ steps.novedades.outputs.reciente }})"
+          body: |
+            La Plataforma de Contratación no aporta datos nuevos al feed.
+
+            Dato más reciente leído: ${{ steps.novedades.outputs.reciente }}
+            Días laborables de atraso: ${{ steps.novedades.outputs.atraso }}
+
+            El listado puede estar incompleto. Revisar las licitaciones nuevas directamente en la Plataforma.
