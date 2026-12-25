@@ -1,5 +1,5 @@
 {
-"ultima_sincronizacion": "2026-12-23T19:12:48Z",
+"ultima_sincronizacion": "2026-12-24T18:59:25Z",
 "licitaciones": {
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689248": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689248",
@@ -294,7 +294,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262614": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262614",
-"actualizado": "2026-11-23T08:52:15Z",
+"actualizado": "2026-12-24T17:55:23Z",
 "estado": "EV",
 "tipo": "1",
 "expediente": "66/2026",
@@ -79771,7 +79771,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767836": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767836",
-"actualizado": "2026-11-20T07:46:39Z",
+"actualizado": "2026-12-24T12:11:11Z",
 "estado": "EV",
 "tipo": "3",
 "expediente": "39036/2026",
@@ -81653,8 +81653,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20768072": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20768072",
-"actualizado": "2026-12-04T11:44:54Z",
-"estado": "EV",
+"actualizado": "2026-12-24T10:43:27Z",
+"estado": "ADJ",
 "tipo": "3",
 "expediente": "Expte.5710/2026",
 "organo": "Alcaldia del Ayuntamiento de Salobreña",
@@ -81674,9 +81674,9 @@
 "plazo_ejecucion": "75 días",
 "clasificacion": [],
 "criterios": [
-"Reducción del plazo de ejecución (en días): 0 a 25 puntos 100",
 "Oferta Económica (máximo 45 puntos) 100",
-"Ampliación del plazo de garantía respecto del previsto en el proyecto (hasta 30 puntos) 100"
+"Ampliación del plazo de garantía respecto del previsto en el proyecto (hasta 30 puntos) 100",
+"Reducción del plazo de ejecución (en días): 0 a 25 puntos 100"
 ],
 "pct_jv": 0.0,
 "garantias": [
@@ -81689,13 +81689,14 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OItI7%2Fjf7KmS81gZFETWmA%3D%3D",
 "primera_deteccion": "2026-10-26",
 "cambios": [
-"2026-11-20: estado PUB → EV"
+"2026-11-20: estado PUB → EV",
+"2026-12-25: estado EV → ADJ"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20768074": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20768074",
-"actualizado": "2026-12-09T12:34:49Z",
-"estado": "EV",
+"actualizado": "2026-12-24T12:21:12Z",
+"estado": "ADJ",
 "tipo": "3",
 "expediente": "Expte.5430/2026",
 "organo": "Alcaldia del Ayuntamiento de Salobreña",
@@ -81717,14 +81718,12 @@
 "G6-3"
 ],
 "criterios": [
-"Oferta Económica (máximo 45 puntos) 100",
+"Reducción del plazo de ejecución (en días): 0 a 25 puntos 100",
 "Ampliación del plazo de garantía respecto del previsto en el proyecto (hasta 30 puntos) 100",
-"Reducción del plazo de ejecución (en días): 0 a 25 puntos 100"
+"Oferta Económica (máximo 45 puntos) 100"
 ],
 "pct_jv": 0.0,
-"garantias": [
-"definitiva 5%"
-],
+"garantias": [],
 "revision_precios": "",
 "lotes": 0,
 "url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GneVU/zz0Z%2B51%2B3rmaea1R05LxK8vEFth/OXCIzj4q%2BMo/vqez0qZ8uTYGWMQH84LA2%2BKVFB6hvYCv4%2BczBvS1mqt3dLwTgTG/hEqSM%2BWfl7QB3HKyQaFUExmUVQCerk",
@@ -81732,7 +81731,8 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dnYuaFwk%2BgecCF8sV%2BqtYA%3D%3D",
 "primera_deteccion": "2026-10-26",
 "cambios": [
-"2026-11-20: estado PUB → EV"
+"2026-11-20: estado PUB → EV",
+"2026-12-25: estado EV → ADJ"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20779624": {
@@ -85015,8 +85015,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780213": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780213",
-"actualizado": "2026-12-18T12:42:46Z",
-"estado": "EV",
+"actualizado": "2026-12-24T09:10:17Z",
+"estado": "ADJ",
 "tipo": "3",
 "expediente": "43075/2026",
 "organo": "Alcaldía del Ayuntamiento de Estepona",
@@ -85040,9 +85040,9 @@
 "G4-5"
 ],
 "criterios": [
-"Baja en el precio de ejecución de la obra 25",
-"Distancia a planta de fabricación de las mezclas asfáltias a emplear en  obra 20",
 "Mejora oferta 20",
+"Distancia a planta de fabricación de las mezclas asfáltias a emplear en  obra 20",
+"Baja en el precio de ejecución de la obra 25",
 "Reducción en el plazo de ejecución de la obra 20",
 "Memoria técnica 15 (JV)"
 ],
@@ -85058,7 +85058,8 @@
 "primera_deteccion": "2026-10-27",
 "cambios": [
 "2026-11-02: plazo 2026-11-23 23:59 → 2026-11-26 23:59",
-"2026-11-30: estado PUB → EV"
+"2026-11-30: estado PUB → EV",
+"2026-12-25: estado EV → ADJ"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780221": {
@@ -108020,7 +108021,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827869": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827869",
-"actualizado": "2026-11-03T12:31:51Z",
+"actualizado": "2026-12-24T07:06:07Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "2026/ETSAE0327/00006163E",
@@ -109380,7 +109381,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828119": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828119",
-"actualizado": "2026-12-22T13:14:34Z",
+"actualizado": "2026-12-24T10:06:42Z",
 "estado": "EV",
 "tipo": "3",
 "expediente": "19/2026",
@@ -110732,7 +110733,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828306": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828306",
-"actualizado": "2026-12-21T13:18:20Z",
+"actualizado": "2026-12-24T07:06:16Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "2026/ETSAE0327/00005897E",
@@ -116407,7 +116408,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845923": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845923",
-"actualizado": "2026-11-05T11:45:48Z",
+"actualizado": "2026-12-24T07:05:53Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "2026/ETSAE0327/00006202E",
@@ -119213,8 +119214,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854007": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854007",
-"actualizado": "2026-12-23T12:00:22Z",
-"estado": "EV",
+"actualizado": "2026-12-24T10:48:30Z",
+"estado": "ADJ",
 "tipo": "3",
 "expediente": "45033/2026",
 "organo": "Alcaldía del Ayuntamiento de Estepona",
@@ -119234,8 +119235,8 @@
 "G6-4"
 ],
 "criterios": [
-"Reducción de plazo 20",
-"Baja económica 80"
+"Baja económica 80",
+"Reducción de plazo 20"
 ],
 "pct_jv": 0.0,
 "garantias": [
@@ -119248,7 +119249,8 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YlPyL3Jcucf%2B3JAijKO%2Bkg%3D%3D",
 "primera_deteccion": "2026-11-09",
 "cambios": [
-"2026-12-10: estado PUB → EV"
+"2026-12-10: estado PUB → EV",
+"2026-12-25: estado EV → ADJ"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854011": {
@@ -121051,8 +121053,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854309": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854309",
-"actualizado": "2026-12-17T10:19:00Z",
-"estado": "EV",
+"actualizado": "2026-12-24T12:45:08Z",
+"estado": "ADJ",
 "tipo": "3",
 "expediente": "Expte.5631/2026",
 "organo": "Alcaldia del Ayuntamiento de Salobreña",
@@ -121074,10 +121076,10 @@
 "plazo_ejecucion": "95 días",
 "clasificacion": [],
 "criterios": [
-"Ampliación del plazo de garantía: (Máximo 15 puntos) 100",
 "RESPECTO A LA FASE DE REDACCIÓN DE PROYECTO MÁXIMO 10 PUNTOS 100 (JV)",
-"Precio ofertado.(Máximo 60 puntos) 100",
-"RESPECTO A LA FASE DE EJECUCIÓN DE OBRA DE PROYECTO APROBADO MÁXIMO 15 PUNTOS 100 (JV)"
+"RESPECTO A LA FASE DE EJECUCIÓN DE OBRA DE PROYECTO APROBADO MÁXIMO 15 PUNTOS 100 (JV)",
+"Ampliación del plazo de garantía: (Máximo 15 puntos) 100",
+"Precio ofertado.(Máximo 60 puntos) 100"
 ],
 "pct_jv": 50.0,
 "garantias": [
@@ -121090,7 +121092,8 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FcszAmN5fUr%2B3JAijKO%2Bkg%3D%3D",
 "primera_deteccion": "2026-11-09",
 "cambios": [
-"2026-12-24: estado PUB → EV"
+"2026-12-24: estado PUB → EV",
+"2026-12-25: estado EV → ADJ"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854320": {
@@ -121248,7 +121251,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854357": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854357",
-"actualizado": "2026-12-23T09:19:28Z",
+"actualizado": "2026-12-24T08:00:00Z",
 "estado": "PUB",
 "tipo": "3",
 "expediente": "26EXMA-032",
@@ -140047,8 +140050,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934631": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934631",
-"actualizado": "2026-12-23T12:04:32Z",
-"estado": "ADJ",
+"actualizado": "2026-12-24T09:11:51Z",
+"estado": "RES",
 "tipo": "3",
 "expediente": "CMAYOR/2026/44Y05/0068",
 "organo": "Vicepresidente Tercero y Conseller de Medio Ambiente, Infraestructuras, Territorio y de la Recuperación",
@@ -140078,7 +140081,9 @@
 "url_ppt": "",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8QjjNdBGL8uOUi78BmzhOQ%3D%3D",
 "primera_deteccion": "2026-11-18",
-"cambios": []
+"cambios": [
+"2026-12-25: estado ADJ → RES"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934633": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934633",
@@ -164669,7 +164674,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612",
-"actualizado": "2026-12-23T08:29:31Z",
+"actualizado": "2026-12-24T08:42:14Z",
 "estado": "PUB",
 "tipo": "1",
 "expediente": "P4103400J-2026/000463-PCA",
@@ -164677,37 +164682,37 @@
 "objeto": "Suministro, instalación, integración y puesta en servicio de las soluciones de territorio inteligente, proactivo y saludable (TIPS)- PLAN TIPS \"CORIA DEL RIO AVANZA\" PAI EDIL, en cinco lotes, a adjudicar por procedimiento abierto sujeto a regulación armonizada.",
 "cpv": [
 "35125300",
-"45233294",
 "34970000",
+"45233294",
 "34992000",
 "42961000",
 "45314300",
 "32420000",
-"32342400",
 "35261000",
+"32342400",
 "34928510",
-"38550000",
-"09331200",
 "43323000",
+"38550000",
 "38127000",
+"09331200",
 "48000000",
 "72263000"
 ],
 "importe": 675000.0,
 "valor_estimado": 675000.0,
 "procedimiento": "1",
-"fecha_limite": "2026-12-28 23:59",
+"fecha_limite": "2027-01-12 23:59",
 "nuts": "ES618",
-"provincia_txt": "Sevilla",
+"provincia_txt": "",
 "municipio": "",
 "plazo_ejecucion": "3 meses",
 "clasificacion": [],
 "criterios": [
 "[lote 1]",
-"Aspecto Económico (precio) [1-1] 45",
-"CRITERIOS TÉCNICOS AUTOMÁTICOS [1-2] 23",
 "Características Funcionales [1-1] 20 (JV)",
-"AMPLIACIÓN ALCANCE SUMINISTRO [1-3] 12"
+"AMPLIACIÓN ALCANCE SUMINISTRO [1-3] 12",
+"Aspecto Económico (precio) [1-1] 45",
+"CRITERIOS TÉCNICOS AUTOMÁTICOS [1-2] 23"
 ],
 "pct_jv": 20.0,
 "garantias": [],
@@ -164717,7 +164722,9 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ifvZusxlXbq5gMTfJH7oG6TMJE0Mqh0%2Bshv8K%2B/kEs/cnrTrujJH%2B%2B0aGHoGO0YmN/Dk4GsB2PeQ2R1t0CZwz9RMpDc2IsKeQwEG1qqA4bAZyAJWGsSt0OzTSTyw9JAs",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=emg7X5g3yjydkQsA7ROvsg%3D%3D",
 "primera_deteccion": "2026-11-27",
-"cambios": []
+"cambios": [
+"2026-12-25: plazo 2026-12-28 23:59 → 2027-01-12 23:59"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009617": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009617",
@@ -165666,8 +165673,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139401": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139401",
-"actualizado": "2026-11-24T07:43:32Z",
-"estado": "ADJ",
+"actualizado": "2026-12-24T09:00:32Z",
+"estado": "RES",
 "tipo": "3",
 "expediente": "70058/2026",
 "organo": "Junta de Gobierno del Ayuntamiento de Torrevieja",
@@ -165685,10 +165692,10 @@
 "plazo_ejecucion": "20 meses",
 "clasificacion": [],
 "criterios": [
-"Descripción proceso constructivo, organización de la obra 24 (JV)",
+"Ampliación plazo de garantía 15",
 "Actuación durante el periodo de la garantía 6 (JV)",
 "Oferta económica 55",
-"Ampliación plazo de garantía 15"
+"Descripción proceso constructivo, organización de la obra 24 (JV)"
 ],
 "pct_jv": 30.0,
 "garantias": [
@@ -165700,7 +165707,9 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GWYp0lcRo6bwMxWOt7cuVBF2KX7EPxb/cGsrblsCMDZl%2BAgGCJsaODiaiiZBH1f3Pm2db4UkGzM8WcQXuOqhH8iBb1QRM8KLsj7QAvxL9inVTD3T98KC0nSgQFM0q%2B5s",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MFdr5iyqw1KOUi78BmzhOQ%3D%3D",
 "primera_deteccion": "2026-11-27",
-"cambios": []
+"cambios": [
+"2026-12-25: estado ADJ → RES"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19498826": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19498826",
@@ -166124,8 +166133,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025094": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025094",
-"actualizado": "2026-12-02T11:04:48Z",
-"estado": "PRE",
+"actualizado": "2026-12-24T08:56:41Z",
+"estado": "PUB",
 "tipo": "1",
 "expediente": "2026_043",
 "organo": "Rectorado de la Universidad Miguel Hernández de Elche",
@@ -166138,23 +166147,32 @@
 "importe": 260330.58,
 "valor_estimado": 286363.64,
 "procedimiento": "1",
-"fecha_limite": "",
+"fecha_limite": "2027-01-29 14:00",
 "nuts": "ES521",
 "provincia_txt": "Alicante/Alacant",
 "municipio": "",
-"plazo_ejecucion": "",
+"plazo_ejecucion": "7 meses",
 "clasificacion": [],
-"criterios": [],
-"pct_jv": null,
+"criterios": [
+"1.- Oferta económica 40",
+"7 Composición de la fibra 10",
+"4 Ampliación del plazo de garantía 15",
+"5 Resistencia al arranque de la fibra tras envejecimiento en agua 5",
+"2 Aprobación oficial FIFA Quality del sistema 5",
+"6 Reutilización y reciclaje de los materiales retirados 5",
+"3 Resistencia de la fibra al desgaste simulado 20"
+],
+"pct_jv": 0.0,
 "garantias": [],
 "revision_precios": "",
 "lotes": 0,
-"url_pcap": "",
-"url_ppt": "",
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uOktLHX7rGEmrQ8pxRxqOfZa6kt0ANyB4R0XQ4U%2BBfoaheN/LZsyHTZPt42YJpDXoKra9zIl8fdWAAopP/g5GqDcV3EmPvgTwU30zEK/fPKCx2e6p7hqtlp2aFupgHMr",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qu37%2BwRYj9R2YWlNnIU15Hv7cwcEaLdquImHINf%2BTCneiKPcHtFuTy8SCXZmGXMdoXrBVcDOFvVGjFvh8dFVEpEtYmEoDLj4E0PYty7HPgy1aXEvq3KHa/AEHgtDrQw0",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Uw1i53kz%2F2h%2FR5QFTlaM4A%3D%3D",
 "primera_deteccion": "2026-11-30",
 "cambios": [
-"2026-12-10: importe 247.933,88 € → 260.330,58 €"
+"2026-12-10: importe 247.933,88 € → 260.330,58 €",
+"2026-12-25: estado PRE → PUB; plazo — → 2027-01-29 14:00"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017445": {
@@ -190669,7 +190687,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21105479": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21105479",
-"actualizado": "2026-12-14T08:00:00Z",
+"actualizado": "2026-12-24T10:21:38Z",
 "estado": "PUB",
 "tipo": "1",
 "expediente": "PA-008-2026",
@@ -191204,7 +191222,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193122": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193122",
-"actualizado": "2026-12-23T17:59:49Z",
+"actualizado": "2026-12-23T20:40:45Z",
 "estado": "PUB",
 "tipo": "3",
 "expediente": "22911/2026",
@@ -191225,8 +191243,8 @@
 "G*-2"
 ],
 "criterios": [
-"Oferta económica 75",
-"Memoria descriptiva y de organización (ver Anexo I Pcap ) 25 (JV)"
+"Memoria descriptiva y de organización (ver Anexo I Pcap ) 25 (JV)",
+"Oferta económica 75"
 ],
 "pct_jv": 25.0,
 "garantias": [
@@ -197307,7 +197325,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586115": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586115",
-"actualizado": "2026-12-22T08:58:20Z",
+"actualizado": "2026-12-24T07:05:14Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "GR(CO)-7626 LOTE 3",
@@ -197340,7 +197358,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20068122": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20068122",
-"actualizado": "2026-12-22T08:57:45Z",
+"actualizado": "2026-12-24T07:05:06Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "CO(DT)-7614 - LOTE 3",
@@ -197373,7 +197391,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586119": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586119",
-"actualizado": "2026-12-22T08:57:10Z",
+"actualizado": "2026-12-24T07:05:13Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "GR(CO)-7625 LOTE 2",
@@ -198790,7 +198808,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586123": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586123",
-"actualizado": "2026-12-21T13:11:54Z",
+"actualizado": "2026-12-24T07:05:12Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "SE(CO)-7624-LOTE 1",
@@ -198897,7 +198915,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20106940": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20106940",
-"actualizado": "2026-12-21T13:01:15Z",
+"actualizado": "2026-12-24T07:05:08Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "SE(DT)-7616 LOTE 5",
@@ -198930,7 +198948,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20106942": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20106942",
-"actualizado": "2026-12-21T12:54:59Z",
+"actualizado": "2026-12-24T07:05:07Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "SE(DT)-7615 LOTE 4",
@@ -199160,7 +199178,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20068126": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20068126",
-"actualizado": "2026-12-21T12:21:38Z",
+"actualizado": "2026-12-24T07:05:05Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "JA(DT)-7613 -  LOTE 2",
@@ -206729,6 +206747,460 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=HjKT12YDYLIZ6z7Fco1Vm0uzqpc6XNc5vunUgixzsIkfo9uDdDoSwyo/wNPVQB5PY1NIQwkVAAWpX0q0JwgbxZTqr8HPj%2BJusrX/4q/cCzn3GVhXrFFqN7yFncy7YfRK",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lTl1E1s4Uj9SYrkJkLlFdw%3D%3D",
 "primera_deteccion": "2026-12-24",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204306": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204306",
+"actualizado": "2026-12-24T18:27:43Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "Expte 11794/2026 Edificio multiusos",
+"organo": "Pleno del Ayuntamiento de Aljaraque",
+"objeto": "Redacción de Proyecto+Construcción de Edificio Multiusos en Aljaraque. 2 lotes: Lote 1:Redaccion Proyecto de Ejecucion y ejecucion de las obras; Lote 2: Direccion Obra, Direccion Ejecucion Obra y Coordinacion Seguridad+Salud. Operacion cofinanciada por Unión Europea (FEDER), marco del Programa Plurirregional de España 2021-2027 y Plan de Actuación Integrado de Aljaraque (Plan EDIL).",
+"cpv": [
+"45210000",
+"71520000",
+"71247000",
+"71317210",
+"71221000",
+"71245000"
+],
+"importe": 5397991.74,
+"valor_estimado": 5397991.74,
+"procedimiento": "1",
+"fecha_limite": "2027-01-27 23:59",
+"nuts": "ES615",
+"provincia_txt": "Huelva",
+"municipio": "Aljaraque",
+"plazo_ejecucion": "18 meses",
+"clasificacion": [],
+"criterios": [
+"[lote 1]",
+"Ampliación del plazo de garantía de la obra Lote 1 10",
+"Oferta economica Lote 1 40",
+"Memoria técnica Lote 1 40 (JV)",
+"Experiencia del equipo de redacción Lote 1 10"
+],
+"pct_jv": 40.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 2,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pn6oaWHrU/GqblQcSi2WCnYe3TCfZ2yZtT0Y9qoQ1u8/YV2q4m/krXqto4TdALasY4QeRdE5g7bRteQ7I%2Bji7UOcYeg5DiejWdWtDBvebec//q7NB2iMZvNyf0xrJmjt",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kh4wwD%2BWxYlefcgkhXJyNjneGRaZ2%2B30eVfQctK5SWQ0HsNc1J7uyrF1k3b0sy7GQycYWVnhy5/YFZhoSr2/T/TWKQk3si6pY3JjHW7fiWg//q7NB2iMZvNyf0xrJmjt",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DUbDWvXn0j710HRJw8TEnQ%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204316": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204316",
+"actualizado": "2026-12-24T12:38:38Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "2026/541",
+"organo": "Comisión Ejecutiva de Mercados Centrales de Abastecimiento de Sevilla S.A. (MERCASEVILLA S.A.)",
+"objeto": "Contrato de obras de restauración y pintura del exterior del Edificio Administrativo, renovación de la rotulación corporativa, y rotulación exterior de varios espacios de Mercados Centrales de Abastecimiento de Sevilla, S.A. (Mercasevilla, S.A.). Expte. 2026/541.",
+"cpv": [
+"45000000"
+],
+"importe": 809567.58,
+"valor_estimado": 971481.1,
+"procedimiento": "1",
+"fecha_limite": "2027-02-01 23:59",
+"nuts": "ES618",
+"provincia_txt": "Sevilla",
+"municipio": "Sevilla",
+"plazo_ejecucion": "120 días",
+"clasificacion": [
+"C4-3"
+],
+"criterios": [
+"Oferta económica 70",
+"Memoria tecnica 30 (JV)"
+],
+"pct_jv": 30.0,
+"garantias": [
+"definitiva 5%",
+"complementaria 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4SA8DpMCilgKLKAOm8Ittkz%2BPPQmHOmkTMFa6G9/GwEBTQ2I%2BROtCt7BfUd21VJW9DEfUQqxaxqswZ1xeUJS%2B2QJirgAxfT1B0M1tqDLnOqB0nvVKRzfe4rpHcnlPhSZ",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kcHwYFBfxMfzW%2Bv7B797zJpSarLMAlxpejeYSeW3K395rUz8eZh%2BG%2B6FvD28ETmUw7fV48Smmq/eDg8f9kFuhvSGhju4jeNV4LAPX7BzNjvVTD3T98KC0nSgQFM0q%2B5s",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=D5O1rG91y3Hi0Kd8%2Brcp6w%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204318": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204318",
+"actualizado": "2026-12-24T12:25:04Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "2026 539",
+"organo": "Comisión Ejecutiva de Mercados Centrales de Abastecimiento de Sevilla S.A. (MERCASEVILLA S.A.)",
+"objeto": "Contrato de obras de renovación de pavimento hormigón en muelle de carga de nave V de Mercasevilla . EXPTE. 2026/539",
+"cpv": [
+"45000000"
+],
+"importe": 279638.68,
+"valor_estimado": 335566.41,
+"procedimiento": "1",
+"fecha_limite": "2027-02-01 23:59",
+"nuts": "ES618",
+"provincia_txt": "Sevilla",
+"municipio": "Sevilla",
+"plazo_ejecucion": "90 días",
+"clasificacion": [],
+"criterios": [
+"Criterios de valoración cuantificables mediante juicio de valor (subjetivos). Memoria Técnica. 30 (JV)",
+"Oferta económica 70"
+],
+"pct_jv": 30.0,
+"garantias": [
+"complementaria 5%",
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yjNJvNCIpaLjXfAAu4DhDNN9H38vThJ7RYzsABDEnOF4zaiBiH9cvSsROipI/nbDgH/ry%2BjnglBvMklfBBcP6RcF9%2BYgQ9Hw1u8kznOKEVeCx2e6p7hqtlp2aFupgHMr",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DFj7ZPf62INNrWE%2Bz7fQskP7om1ePStUwp2O0s6oOk%2Bw/lTftskK4KqlXbL/XjLlIKoDLxpNd98nASzzkd%2Bam6%2BxZPWJr0sSD9YU0ioIXbSB0nvVKRzfe4rpHcnlPhSZ",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HUHGyR%2B8Fv3i0Kd8%2Brcp6w%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204319": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204319",
+"actualizado": "2026-12-24T12:10:35Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "SEC 010/2026-2268",
+"organo": "Alcaldía del Ayuntamiento de Salar",
+"objeto": "Obra que comprende redacción de proyecto y ejecución de obra de limpieza y encauzamiento del arroyo de Salar a su paso por el BIC Villa Romana",
+"cpv": [
+"45240000",
+"45247230",
+"71000000",
+"71317200",
+"45112000",
+"71310000",
+"45111291",
+"45246000",
+"45246200",
+"45112500",
+"45112600",
+"45246400"
+],
+"importe": 352800.0,
+"valor_estimado": 352800.0,
+"procedimiento": "1",
+"fecha_limite": "2027-01-20 10:00",
+"nuts": "ES614",
+"provincia_txt": "Granada",
+"municipio": "",
+"plazo_ejecucion": "10 meses",
+"clasificacion": [],
+"criterios": [
+"Precio 15",
+"Experiencia previa del director del proyecto en realización estudios o proyectos para obras similares en cauces públicos de interés con grandes cuencas de aportación superiores a 5.000 km2 y caudales superiores a 1.500 m3/s 6",
+"Experiencia previa del director del proyecto en realización estudios o proyectos para obras similares en cauces públicos de interés con grandes cuencas de aportación superiores a 9.000 km2 y caudales superiores a 7.000 m3/s 12",
+"Experiencia previa en obras similares en cauces con importe de licitación 100% (x2) superior al de la presente licitación (superior a 352800,00 x 2 = 705600,00) 3",
+"Disponibilidad de materiales a consumir de cantera a menos de 30 km de distancia de la obra 6",
+"Ampliación del plazo de garantía 6",
+"Formación previa especializada del director/redactor del proyecto, acreditada mediante cursos oficiales o impartidos a nivel universitario, de cálculos hidráulicos/hidrológicos, cálculo de estructuras, diseño asistido por ordenador, diseño de trazado de obras lineales, gestión de presupuestos 2",
+"Memoria técnica 45 (JV)",
+"Experiencia previa en obras similares en cauces con importe de licitación 200% (x3) superior al de la presente licitación (superior a 352800,00 x 3 = 1058400,00) 5"
+],
+"pct_jv": 45.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79T%2B5sdVdhEMujkd6m7bv1qevN9/vanT3GtIhHswCIbA0eGXpKFs/8gFDcLnt5C/iQPU8FFIUDslttNY15v4P1W6AWtl6g5VOBysPoT3P8lt/o8fNevwsujgRzaBbugn",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tEcRR9XJlo7fGV35DpUxZPgkmyBFT0RPeuRpnIySc5qJLIhFVGHovGYSNIKNBkQnZ/GPfDamC/vCVlyc353hODk5WHXNL3HEhUnTknv6%2B65JOVDbGCDM%2BMigrvuVS7Rv",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=foug%2Bp8bhVy2gkLQ8TeYKA%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204360": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204360",
+"actualizado": "2026-12-24T09:27:48Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "02-26 PASS Obras Pista Skateboard",
+"organo": "Alcaldía del Ayuntamiento de Chipiona",
+"objeto": "Ejecución de las obras de construcción de una Pista de Skateboard (Skate Bowl) en el parque Blas Infante de Chipiona (Cádiz), conforme al proyecto técnico aprobado y a los pliegos que rigen la contratación.",
+"cpv": [
+"45212200",
+"45212211"
+],
+"importe": 52360.0,
+"valor_estimado": 52360.0,
+"procedimiento": "14",
+"fecha_limite": "2027-01-12 23:59",
+"nuts": "ES612",
+"provincia_txt": "Cádiz",
+"municipio": "Chipiona",
+"plazo_ejecucion": "2 meses",
+"clasificacion": [],
+"criterios": [
+"1.- Menor Precio 100"
+],
+"pct_jv": 0.0,
+"garantias": [],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zww2qyhkshHt0gR2UxB9UP7C8RRmZTE6OJ7nhwMFOzrwSoelKwygwkaluVMLDHgvjc9F5k7TjCf/wAfVByVerDAO3LV%2BSO7QvGVQyIH1pyffdyQgZAdTm3EfcUAC7CJ6",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7EthrW6SZ1C11/z1ug79pzEK/IUWGFZJhgUZQ6NX7nTuacILuwtwTq%2BFlA3IKKaUEBav1VZ6k41zMqGbuXyZqsDHsETdb2RJ3CKEQ/xHzKRt/o8fNevwsujgRzaBbugn",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BZSuqNXcnIk%2Bk2oCbDosIw%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204372": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204372",
+"actualizado": "2026-12-24T09:14:09Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "B54264626020",
+"organo": "Dirección General de Carreteras",
+"objeto": "OB-V-26020; 54.1255/26 Mejoras funcionales y de seguridad vial y medidas de integración ambiental de la Autovía A-7. Tramo: Enlace con la CV-35 - enlace con la V30, P.K. 324 Al P.K.326+900",
+"cpv": [
+"45233000"
+],
+"importe": 127744106.6,
+"valor_estimado": 147108674.82,
+"procedimiento": "1",
+"fecha_limite": "2027-02-15 19:00",
+"nuts": "ES523",
+"provincia_txt": "Valencia/València",
+"municipio": "",
+"plazo_ejecucion": "56 meses",
+"clasificacion": [
+"B2-6",
+"A2-5",
+"B4-6",
+"G4-5"
+],
+"criterios": [
+"Oferta técnica 40 (JV)",
+"Precio 60"
+],
+"pct_jv": 40.0,
+"garantias": [
+"definitiva 5%",
+"complementaria 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8ZUtixPxrCSSWqNTJlyoiwtn/CBzeOjXbuX9JzFhvxAnpke%2B7/Kmyx%2BVp4KXhb/I54r6prvwpH12Vf14HF0pNE3YQhSE920dayTXvu/OfFIC1/zDIE0Kw/PWNnLS0Z0z",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RFapTf5fosrpVWopojgk8XJ5thLCXX4IS8jlcgsEfzIpmV53PlLl9iRoEGDrg0qx6rED9O%2Bg7gPX%2BdbEGKy4FF%2ByzdagdH81NSLx7yW%2BULv3GVhXrFFqN7yFncy7YfRK",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wtdaRcuKkuCTylGzYmBF9Q%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204402": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204402",
+"actualizado": "2026-12-24T08:44:16Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "B54264626007",
+"organo": "Dirección General de Carreteras",
+"objeto": "OB-V-26007; 54.1261/26 Mejora de la capacidad y funcionalidad del enlace entre la autovía V-30 de acceso sur al puerto de Valencia y la CV-30, margen derecha de V-30 15-V-7460",
+"cpv": [
+"45233000"
+],
+"importe": 38584807.75,
+"valor_estimado": 42088432.5,
+"procedimiento": "1",
+"fecha_limite": "2027-04-01 19:00",
+"nuts": "ES523",
+"provincia_txt": "Valencia/València",
+"municipio": "",
+"plazo_ejecucion": "48 meses",
+"clasificacion": [
+"B2-5",
+"G4-5"
+],
+"criterios": [
+"Precio 60",
+"Oferta técnica 40 (JV)"
+],
+"pct_jv": 40.0,
+"garantias": [
+"definitiva 5%",
+"complementaria 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uWfkEQ8ktWShO21H8L4TQriIwOcDxJ1VymLyl4o48d2d14iQTd78Gn/Tl4OwBpSaf8PqmsVK%2Bx24MoR/TCWZnLddQDrmmeuvINnA2w7yx2sC1/zDIE0Kw/PWNnLS0Z0z",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=G%2BZC4xI7gZF2102sXCG8/lncIOav0FGiwzqVX3Hfalh9H/HFv0NGSZHkP7q7cIpvOW6VPlmHpaGYTWbGcF4wYzU2qXpoMC1XGdTpD4GHqUht/o8fNevwsujgRzaBbugn",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4pKKWi6oZjv%2B3JAijKO%2Bkg%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18067001": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18067001",
+"actualizado": "2026-12-24T08:01:24Z",
+"estado": "RES",
+"tipo": "3",
+"expediente": "23841/2025",
+"organo": "Alcaldía del Ayuntamiento de Montilla",
+"objeto": "Obra de demoliciones y movimientos de tierras para trabajos necesarios en la ejecución de las obras \"Reurbanización c/San José\" de Montilla",
+"cpv": [
+"45520000",
+"43200000"
+],
+"importe": 23066.6,
+"valor_estimado": 23066.6,
+"procedimiento": "9",
+"fecha_limite": "2025-10-20 23:59",
+"nuts": "ES613",
+"provincia_txt": "Córdoba",
+"municipio": "Montilla",
+"plazo_ejecucion": "",
+"clasificacion": [],
+"criterios": [
+"Oferta económica 100"
+],
+"pct_jv": 0.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "No está prevista la revisión de precios.",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=EdVbQHsNsSZV0LR2THJyQG2AgTaMDYatcvXIDN5%2BqYTZ1u1Oj9ByVYpEqeyMnC/exY6SELVZXPjI88lUdi7Xdkp5vdTqIdGhC8/DuDsiqv7DdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=MCtwXTY2CWje0OX6EbyZRxrqm13GI%2BUKaw0UP81S1jIL1pNImiFPeDKv%2BwplLQ6CO2A71tuTd71wDQwEZz0BwDQbczzfImauZjDvN/fIfpY//q7NB2iMZvNyf0xrJmjt&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w7V3vEVhIkuqb7rCcv76BA%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204443": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204443",
+"actualizado": "2026-12-24T06:18:28Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "SEC 010/2026-2224",
+"organo": "Alcaldía del Ayuntamiento de Salar",
+"objeto": "Obra que comprende redacción de proyecto y ejecución de obra de acondicionamiento de tramo urbano del arroyo de Salar en su margen derecho",
+"cpv": [
+"45240000",
+"71310000",
+"71000000",
+"45246200",
+"45112500",
+"45247230",
+"45111291",
+"45112600",
+"45246400",
+"45112000",
+"45246000",
+"71317200"
+],
+"importe": 2308524.79,
+"valor_estimado": 2308524.79,
+"procedimiento": "1",
+"fecha_limite": "2027-01-20 10:00",
+"nuts": "ES614",
+"provincia_txt": "Granada",
+"municipio": "",
+"plazo_ejecucion": "17 meses",
+"clasificacion": [
+"E5-4"
+],
+"criterios": [
+"Experiencia previa en obras similares en cauces con importe de licitación 200% (x3) superior al de la presente licitación (superior a 2308524,79 x 3 = 6925574,37) 5",
+"Precio 15",
+"Memoria técnica 45 (JV)",
+"Formación previa especializada del director/redactor del proyecto, acreditada mediante cursos oficiales o impartidos a nivel universitario, de cálculos hidráulicos/hidrológicos, cálculo de estructuras, diseño asistido por ordenador, diseño de trazado de obras lineales, gestión de presupuestos 2",
+"Disponibilidad de materiales a consumir de cantera a menos de 30 km de distancia de la obra 6",
+"Experiencia previa del director del proyecto en realización estudios o proyectos para obras similares en cauces públicos de interés con grandes cuencas de aportación superiores a 5.000 km2 y caudales superiores a 1.500 m3/s 6",
+"Experiencia previa en obras similares en cauces con importe de licitación 100% (x2) superior al de la presente licitación (superior a 2308524,79 x 2 = 4617049,58) 3",
+"Experiencia previa del director del proyecto en realización estudios o proyectos para obras similares en cauces públicos de interés con grandes cuencas de aportación superiores a 9.000 km2 y caudales superiores a 7.000 m3/s 12",
+"Ampliación del plazo de garantía 6"
+],
+"pct_jv": 45.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jeFGpBYopxNJqMa%2B/on4ACmaGGlSxmtTmY6lJCG4qfc3U1e1hZU6eOqD801m1pKwToxpyAGGHlWMBvtUbEcTT1onzeH8B16S9M7pEX9YIA7VTD3T98KC0nSgQFM0q%2B5s",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VAUOLtdhppifGIM83Y8aV901rVi089ej9bBY5kpehp/GL4ege5nOjS4cEqyoriG3XFxpwBzvUzZZD5z2O/GkA05k2jmEx/bLVuwL2/bL86v6CYyL7SIrUOBFfNf52ZqA",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gtfy%2FUam%2BPGTylGzYmBF9Q%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204450": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204450",
+"actualizado": "2026-12-23T20:48:50Z",
+"estado": "PUB",
+"tipo": "2",
+"expediente": "08-26 PASS Serv Inst Desinst Escenario Carpa",
+"organo": "Alcaldía del Ayuntamiento de Chipiona",
+"objeto": "Servicio de instalación y desinstalación de escenarios, carpas y accesorios afines.",
+"cpv": [
+"79952000",
+"45223800"
+],
+"importe": 10743.8,
+"valor_estimado": 42975.21,
+"procedimiento": "14",
+"fecha_limite": "2027-01-11 23:59",
+"nuts": "ES612",
+"provincia_txt": "Cádiz",
+"municipio": "Chipiona",
+"plazo_ejecucion": "1 años",
+"clasificacion": [],
+"criterios": [
+"2. Capacidad y tiempo de respuesta e instalación. 25",
+"1.- Menor Precio (Suma Unitarios) 75"
+],
+"pct_jv": 0.0,
+"garantias": [],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=U62S0TNuUVM9k3WfO8u37s76SMB9K7QtuleJgNacg1Ja7ZKNgFz3ntgvODZ4TyQkft2oySjg53QCV5/gzlpmMrlsh7SpJhCkXpAd9iRQcYoZyAJWGsSt0OzTSTyw9JAs",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZhYRLAAE20E1Np1VZpskaXOe7yCqeDzc4p0DMyTDXpa1UL8sr0yVbd/z65I2rJBdqfKSlLEIXzpd1b9yAcsUlW1Z3OAwFLiGqJkELnZ4oT7VTD3T98KC0nSgQFM0q%2B5s",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AutmuorSdtfi0Kd8%2Brcp6w%3D%3D",
+"primera_deteccion": "2026-12-25",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204454": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204454",
+"actualizado": "2026-12-23T19:34:41Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "1510/2026",
+"organo": "Alcaldía del Ayuntamiento de Moixent",
+"objeto": "Obras de modificación y sustitución del sistema de climatización del auditorio municipal Gabriel Aracil",
+"cpv": [
+"45331220",
+"45331200"
+],
+"importe": 57508.48,
+"valor_estimado": 57508.48,
+"procedimiento": "14",
+"fecha_limite": "2027-01-11 23:59",
+"nuts": "ES523",
+"provincia_txt": "Valencia/València",
+"municipio": "",
+"plazo_ejecucion": "2 meses",
+"clasificacion": [],
+"criterios": [
+"Oferta económica 80",
+"Reducción del plazo de ejecución 20"
+],
+"pct_jv": 0.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dGDC/7KJo0r3/oAHYcgO%2BS/nprgmxI0zjeOUeB9%2BOzc7hhW1reJDKkrMhIzJKNQUab96fwnFYxddlrW1c1juW/JS6LSxRWJlvRyluHs/rX73GVhXrFFqN7yFncy7YfRK",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KyaWfF6%2BQBOyyBa9ZVeQ0OTDUIfT743ZIH3NY/kmQzwI6kjKqEdNty9tYt72zG8sLn8KHEDBD4WKHK/BeLBBnTNbW62frRcM2FCK06tATJk//q7NB2iMZvNyf0xrJmjt",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nV%2B34Zl9MgJ%2BF6L2uCfUWg%3D%3D",
+"primera_deteccion": "2026-12-25",
 "cambios": []
 }
 },
