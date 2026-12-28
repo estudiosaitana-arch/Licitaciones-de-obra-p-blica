@@ -2,10 +2,12 @@
 # -*- coding: utf-8 -*-
 """
 Vigilancia de licitaciones de obras en la Plataforma de Contratación del
-Sector Público (PLACSP). Versión 3.
+Sector Público (PLACSP). Versión 4.
 
 Qué hace en cada ejecución
-  1. Lee el feed ATOM de la Plataforma (y, si se pide, los ficheros ZIP mensuales).
+  1. Lee los dos canales ATOM de la Plataforma: perfiles alojados y plataformas
+     autonómicas agregadas (Junta de Andalucía, entre otras), y, si se pide,
+     los ficheros ZIP mensuales.
   2. Guarda en una base local (base_licitaciones.json) todas las licitaciones de
      obras del ámbito geográfico, sin duplicados, conservando la versión más reciente
      y anotando los cambios de estado, plazo e importe.
@@ -45,6 +47,12 @@ FEED_URL = ("https://contrataciondelestado.es/sindicacion/sindicacion_643/"
             "licitacionesPerfilesContratanteCompleto3.atom")
 ZIP_URL = ("https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/"
            "licitacionesPerfilesContratanteCompleto3_{}.zip")
+# Canal de agregación: licitaciones publicadas en plataformas autonómicas (sin contratos menores)
+FEED_AGREGADAS_URL = ("https://contrataciondelestado.es/sindicacion/sindicacion_1044/"
+                      "PlataformasAgregadasSinMenores.atom")
+ZIP_AGREGADAS_URL = ("https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/"
+                     "PlataformasAgregadasSinMenores_{}.zip")
+MESES_CARGA_AGREGADAS = 3  # carga inicial automática del canal de agregación
 ATOM = "{http://www.w3.org/2005/Atom}"
 BASE_POR_DEFECTO = "base_licitaciones.json"
 SALIDA_POR_DEFECTO = "licitaciones_en_plazo.xlsx"
@@ -323,8 +331,9 @@ def extrae(entry):
 
 # -------------------------------------------------------------- ámbito geográfico
 PROVINCIAS_TEXTO = {  # respaldo cuando una entrada no trae código NUTS
-    "ES52": ["alicante", "alacant", "castellon", "castello", "valencia"],
-    "ES61": ["almeria", "cadiz", "cordoba", "granada", "huelva", "jaen", "malaga", "sevilla"],
+    "ES52": ["alicante", "alacant", "castellon", "castello", "valencia",
+             "comunitat valenciana", "comunidad valenciana"],
+    "ES61": ["andalucia", "almeria", "cadiz", "cordoba", "granada", "huelva", "jaen", "malaga", "sevilla"],
     "ES62": ["murcia"],
 }
 
@@ -334,6 +343,10 @@ def en_ambito(reg, nuts_list, lugares):
         return True
     cod = reg["nuts"]
     prov = normaliza(reg["provincia_txt"])
+    # Junta de Andalucía sin provincia informada (código vacío o solo de país)
+    if (len(cod) <= 2 and not prov and "juntadeandalucia.es" in reg.get("url", "")
+            and any(p.startswith("ES61") or p in ("ES6", "ES") for p in nuts_list)):
+        return True
     for pref in nuts_list:
         if cod:
             if cod.startswith(pref):
@@ -483,13 +496,13 @@ def lee_feed(lector, max_paginas, hasta, url=FEED_URL):
     return paginas
 
 
-def lee_zip(lector, aaaamm, carpeta="zips"):
+def lee_zip(lector, aaaamm, carpeta="zips", url=ZIP_URL, prefijo="placsp"):
     os.makedirs(carpeta, exist_ok=True)
-    destino = os.path.join(carpeta, f"placsp_{aaaamm}.zip")
+    destino = os.path.join(carpeta, f"{prefijo}_{aaaamm}.zip")
     mes_actual = date.today().strftime("%Y%m")
     if not os.path.exists(destino) or aaaamm == mes_actual:  # el del mes en curso cambia cada día
         print(f"  Descargando fichero mensual {aaaamm}...")
-        descarga(ZIP_URL.format(aaaamm), destino)
+        descarga(url.format(aaaamm), destino)
     with zipfile.ZipFile(destino) as z:
         nombres = [n for n in z.namelist() if n.lower().endswith(".atom")]
         print(f"  {aaaamm}: {len(nombres)} ficheros ATOM")
@@ -831,7 +844,7 @@ def escribe_xlsx(ruta, abiertas, historico, nuevas, meta):
             c.number_format = FORMATOS["eur"] if j == 4 else "#,##0"
     fila += 2
     notas = [
-        "Fuente: Plataforma de Contratación del Sector Público (feed ATOM licitacionesPerfilesContratanteCompleto3) "
+        "Fuente: Plataforma de Contratación del Sector Público (canales ATOM de perfiles alojados y de plataformas agregadas) "
         "y ficheros mensuales de datos abiertos del Ministerio de Hacienda.",
         "Los días restantes y los vencimientos se recalculan con la fecha del día al abrir el libro.",
         "Plazo de ejecución en meses: los plazos en días se dividen entre 30 y los de años se multiplican por 12.",
@@ -945,7 +958,10 @@ def main():
     ap.add_argument("--abrir", choices=["nunca", "siempre", "novedades"], default="nunca",
                     help="Abrir el resultado al terminar: nunca, siempre o solo si hay nuevas o cambios")
     ap.add_argument("--url", default=FEED_URL, help=argparse.SUPPRESS)
+    ap.add_argument("--url-agregadas", default=None, help=argparse.SUPPRESS)  # "" lo desactiva
     args = ap.parse_args()
+    if args.url_agregadas is None:  # con --url (pruebas) no se consulta el canal real
+        args.url_agregadas = FEED_AGREGADAS_URL if args.url == FEED_URL else ""
     if args.log:  # con pythonw no hay consola: sys.stdout es None y solo se escribe el registro
         fichero = abre_registro(args.log)
         sys.stdout, sys.stderr = Registro(fichero, sys.stdout), Registro(fichero, sys.stderr)
@@ -966,23 +982,45 @@ def ejecuta(args):
     inicio = datetime.now()
 
     zips = sorted(set(args.zip + meses_atras(args.meses))) if (args.zip or args.meses) else []
-    for z in zips:
-        try:
-            lee_zip(lector, z)
-        except Exception as exc:  # noqa: BLE001
-            print(f"  ERROR con el fichero mensual {z}: {exc}", file=sys.stderr)
+    # Cada canal lleva su propio punto de sincronización: si uno se retrasa, el otro no lo arrastra
+    canales = [("perfiles", lector, args.url, ZIP_URL, "placsp", "ultima_sincronizacion", zips)]
+    if args.url_agregadas:
+        meses = zips
+        if not base.datos.get("ultima_sincronizacion_agregadas") and args.url_agregadas == FEED_AGREGADAS_URL:
+            meses = sorted(set(zips + meses_atras(MESES_CARGA_AGREGADAS)))
+        canales.append(("agregadas", Lector(base, nuts_list, lugares), args.url_agregadas,
+                        ZIP_AGREGADAS_URL, "agregadas", "ultima_sincronizacion_agregadas", meses))
 
-    print("Leyendo el feed en vivo...")
-    # margen de 1 día sobre la última sincronización para no perder nada
-    hasta = ""
-    if base.datos.get("ultima_sincronizacion"):
-        ult = datetime.strptime(base.datos["ultima_sincronizacion"], "%Y-%m-%dT%H:%M:%SZ")
-        hasta = (ult - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    paginas = lee_feed(lector, args.paginas, hasta, args.url)
+    paginas, n_zips, recientes = 0, 0, []
+    for nombre, lec, url, url_zip, prefijo, marca, meses in canales:
+        carga_completa = True
+        for z in meses:
+            try:
+                lee_zip(lec, z, url=url_zip, prefijo=prefijo)
+                n_zips += 1
+            except Exception as exc:  # noqa: BLE001
+                carga_completa = False
+                print(f"  ERROR con el fichero mensual {z} ({nombre}): {exc}", file=sys.stderr)
 
-    if lector.mas_reciente:
-        base.datos["ultima_sincronizacion"] = max(base.datos.get("ultima_sincronizacion", ""),
-                                                  lector.mas_reciente)
+        print(f"Leyendo el feed en vivo ({nombre})...")
+        # margen de 1 día sobre la última sincronización para no perder nada
+        hasta = ""
+        if base.datos.get(marca):
+            ult = datetime.strptime(base.datos[marca], "%Y-%m-%dT%H:%M:%SZ")
+            hasta = (ult - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        paginas += lee_feed(lec, args.paginas, hasta, url)
+
+        # Si falla la carga inicial de agregadas no se marca, para repetirla en la siguiente ejecución
+        primera_agregadas = nombre == "agregadas" and not base.datos.get(marca)
+        if lec.mas_reciente and (carga_completa or not primera_agregadas):
+            base.datos[marca] = max(base.datos.get(marca, ""), lec.mas_reciente)
+        recientes.append((nombre, lec.mas_reciente))
+
+    for _, lec, *_resto in canales[1:]:  # totales de la ejecución en el lector principal
+        lector.entradas += lec.entradas
+        if lec.mas_antigua:
+            lector.mas_antigua = min(x for x in (lector.mas_antigua, lec.mas_antigua) if x)
+        lector.mas_reciente = max(lector.mas_reciente, lec.mas_reciente)
     base.guarda()
 
     # Licitaciones abiertas
@@ -1033,7 +1071,7 @@ def ejecuta(args):
                 "actualizado": ahora.replace(microsecond=0),
                 "ambito": ", ".join(nuts_list + lugares) or "Toda España",
                 "rango": rango.strip() or "Sin límite",
-                "fuentes": f"{len(zips)} fichero(s) mensual(es) + {paginas} página(s) del feed",
+                "fuentes": f"{n_zips} fichero(s) mensual(es) + {paginas} página(s) de {len(canales)} canal(es)",
                 "entradas": lector.entradas,
                 "periodo": periodo or "Sin entradas nuevas",
                 "en_base": len(base.lic),
@@ -1043,11 +1081,13 @@ def ejecuta(args):
             escritos.append(escribe_csv([a_fila(k, r, base.nuevas, ahora) for k, r in abiertas], salida))
 
     print("\n" + "=" * 78)
-    print(f"Fuentes:  {len(zips)} fichero(s) mensual(es) + {paginas} página(s) del feed "
+    print(f"Fuentes:  {n_zips} fichero(s) mensual(es) + {paginas} página(s) del feed "
           f"({(datetime.now() - inicio).seconds} s)")
     print(f"Entradas leídas en total:     {lector.entradas}")
     if lector.mas_antigua:
         print(f"Periodo cubierto:             {lector.mas_antigua[:10]} a {lector.mas_reciente[:10]}")
+    for nombre, reciente in recientes:
+        print(f"Dato más reciente ({nombre}):  {reciente[:10] or 'sin datos'}")
     print(f"Licitaciones en la base:      {len(base.lic)}")
     if primera_vez:
         print("Primera ejecución: todas las licitaciones cuentan como nuevas.")

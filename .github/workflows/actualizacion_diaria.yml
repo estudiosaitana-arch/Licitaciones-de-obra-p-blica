@@ -35,6 +35,7 @@ jobs:
       MESES: ${{ inputs.meses || '0' }}
       FEED: https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom
       ZIPS: https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3
+      FEED_AGREGADAS: https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom
     steps:
       - uses: actions/checkout@v7
 
@@ -60,6 +61,7 @@ jobs:
             esac
           }
           comprueba "Feed ATOM" "$FEED" ""
+          comprueba "Feed de plataformas agregadas" "$FEED_AGREGADAS" ""
           if [ "$MESES" != "0" ]; then
             comprueba "Fichero mensual $(date +%Y%m)" "${ZIPS}_$(date +%Y%m).zip" "-I"
           fi
@@ -115,7 +117,9 @@ jobs:
             enviar=false
           fi
           # Aviso de feed parado: días laborables (L-V) transcurridos desde el dato más reciente leído.
-          reciente=$(grep -oP 'Periodo cubierto:.* a \K[0-9]{4}-[0-9]{2}-[0-9]{2}' resumen.txt || true)
+          # Manda el canal más atrasado; si alguno no aporta datos, se avisa.
+          reciente=$(grep -oP 'Dato más reciente \([a-z]+\):\s*\K[0-9]{4}-[0-9]{2}-[0-9]{2}' resumen.txt | sort | head -1 || true)
+          if grep -qP 'Dato más reciente \([a-z]+\):\s*sin datos' resumen.txt; then reciente=""; fi
           atraso=0
           if [ -n "$reciente" ]; then
             dia="$reciente"; hoy=$(date +%F)

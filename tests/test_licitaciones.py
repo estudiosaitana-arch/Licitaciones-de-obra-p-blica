@@ -264,6 +264,30 @@ class Escenario(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(self.dir, "solo.xlsx")))
 
 
+class Agregadas(unittest.TestCase):
+    """Canal de plataformas agregadas (Junta de Andalucía), con su propia sincronización."""
+
+    def test_dos_canales(self):
+        d = tempfile.mkdtemp()
+        junta = entrada(9, marca(-3), "PUB", "3", "Museo Flamenco", 6457338.94, ["45212313"],
+                        "", "", "", dia(40)).replace(
+            "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=X9",
+            "https://www.juntadeandalucia.es/detalle?idExpediente=1043122")
+        urls = []
+        for nombre, contenido in (("perfiles.atom", pagina([F_NUEVA])), ("agregadas.atom", pagina([junta]))):
+            Path(d, nombre).write_text(contenido, encoding="utf-8")
+            urls.append(Path(d, nombre).resolve().as_uri())
+        res = subprocess.run([sys.executable, SCRIPT, "--url", urls[0], "--url-agregadas", urls[1],
+                              "--salida", "r.csv"], cwd=d, capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        self.assertIn(f"Dato más reciente (agregadas):  {dia(-3)}", res.stdout)
+        with open(os.path.join(d, "r.csv"), encoding="utf-8-sig") as f:
+            self.assertEqual({r["expediente"] for r in csv.DictReader(f, delimiter=";")}, {"EXP-6", "EXP-9"})
+        with open(os.path.join(d, "base_licitaciones.json"), encoding="utf-8") as f:
+            base = json.load(f)
+        self.assertLess(base["ultima_sincronizacion_agregadas"], base["ultima_sincronizacion"])
+
+
 class Utilidades(unittest.TestCase):
     def test_horario_verano_e_invierno(self):
         self.assertEqual(L.a_utc("2026-10-05T14:58:56.605+02:00"), "2026-10-05T12:58:56Z")

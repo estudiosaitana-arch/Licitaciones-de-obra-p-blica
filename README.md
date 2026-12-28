@@ -4,7 +4,7 @@ Vigilancia diaria de licitaciones de **obras** en plazo publicadas en la
 [Plataforma de Contratación del Sector Público](https://contrataciondelestado.es) (PLACSP),
 filtradas por ámbito geográfico (por defecto, Comunitat Valenciana y Andalucía).
 
-El script lee el feed ATOM oficial de la Plataforma y los ficheros mensuales de datos abiertos que publica
+El script lee los dos canales ATOM oficiales de la Plataforma (perfiles alojados y plataformas autonómicas agregadas, como la de la Junta de Andalucía) y los ficheros mensuales de datos abiertos que publica
 [Hacienda](https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx).
 Con ellos:
 
