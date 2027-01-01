@@ -1,5 +1,5 @@
 {
-"ultima_sincronizacion": "2026-12-30T18:55:20Z",
+"ultima_sincronizacion": "2026-12-31T18:53:49Z",
 "licitaciones": {
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689248": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689248",
@@ -9344,7 +9344,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18477551": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18477551",
-"actualizado": "2026-11-13T06:27:50Z",
+"actualizado": "2026-12-31T08:16:22Z",
 "estado": "ADJ",
 "tipo": "3",
 "expediente": "TSA0082167",
@@ -94332,8 +94332,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20798222": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20798222",
-"actualizado": "2026-12-09T07:28:50Z",
-"estado": "EV",
+"actualizado": "2026-12-31T08:52:54Z",
+"estado": "RES",
 "tipo": "3",
 "expediente": "13296/2026",
 "organo": "Alcaldía del Ayuntamiento de Manilva",
@@ -94364,7 +94364,8 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XfLCrUnszFQ36J9Lctlsuw%3D%3D",
 "primera_deteccion": "2026-10-29",
 "cambios": [
-"2026-12-10: estado PUB → EV"
+"2026-12-10: estado PUB → EV",
+"2027-01-01: estado EV → RES"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15794765": {
@@ -95097,7 +95098,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17259943": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17259943",
-"actualizado": "2026-12-28T09:13:57Z",
+"actualizado": "2026-12-31T08:27:03Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "27521/2025",
@@ -95116,12 +95117,12 @@
 "plazo_ejecucion": "16 meses",
 "clasificacion": [],
 "criterios": [
-"Propuesta técnica 40 (JV)",
-"Propuesta económica 17",
-"Propuesta de mejoras 8 (JV)",
 "Propuesta criterios sociales 10",
-"Propuesta establecimiento indicadores impacto de la obra 10",
-"Popuesta criterios de calidad 15"
+"Propuesta económica 17",
+"Propuesta técnica 40 (JV)",
+"Popuesta criterios de calidad 15",
+"Propuesta de mejoras 8 (JV)",
+"Propuesta establecimiento indicadores impacto de la obra 10"
 ],
 "pct_jv": 48.0,
 "garantias": [
@@ -131894,7 +131895,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15329520": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15329520",
-"actualizado": "2026-11-11T07:38:28Z",
+"actualizado": "2026-12-31T10:46:58Z",
 "estado": "EV",
 "tipo": "3",
 "expediente": "1633/2024 Obras ascensor auditorio",
@@ -145272,8 +145273,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957039": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957039",
-"actualizado": "2026-11-19T16:09:42Z",
-"estado": "PUB",
+"actualizado": "2026-12-31T18:17:58Z",
+"estado": "ADJ",
 "tipo": "3",
 "expediente": "14619/2026",
 "organo": "Alcaldía del Ayuntamiento de Manilva",
@@ -145303,7 +145304,9 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jKvPcUeFBSZnInmMU/S0zeLs7QLach3a%2BLrW1Sv6WUD4fDGiaG4MEyK3gifYhEoXRm2wH1KdCg334ptom035mjDJGm9zUUYt9qorU5zQKbzDdQD9RyhUmzT4jZ2In4zL",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BjvXgo90f0k%2FbjW6njtWLw%3D%3D",
 "primera_deteccion": "2026-11-20",
-"cambios": []
+"cambios": [
+"2027-01-01: estado PUB → ADJ"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957057": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957057",
@@ -156385,8 +156388,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983367": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983367",
-"actualizado": "2026-12-30T18:29:08Z",
-"estado": "EV",
+"actualizado": "2026-12-31T08:30:57Z",
+"estado": "RES",
 "tipo": "3",
 "expediente": "12832/2026",
 "organo": "Alcaldía del Ayuntamiento de Manilva",
@@ -156421,7 +156424,8 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FeGTqloxg89J8Trn0ZPzLw%3D%3D",
 "primera_deteccion": "2026-11-24",
 "cambios": [
-"2026-12-31: estado PUB → EV"
+"2026-12-31: estado PUB → EV",
+"2027-01-01: estado EV → RES"
 ]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983374": {
@@ -165883,7 +165887,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009892": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009892",
-"actualizado": "2026-12-21T12:17:13Z",
+"actualizado": "2026-12-31T10:13:27Z",
 "estado": "EV",
 "tipo": "1",
 "expediente": "CMAYOR/2026/SGISE/0007",
@@ -181874,8 +181878,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480986": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480986",
-"actualizado": "2026-12-03T13:44:56Z",
-"estado": "ADJ",
+"actualizado": "2026-12-31T11:14:11Z",
+"estado": "RES",
 "tipo": "3",
 "expediente": "806/2026 Renovación red de agua",
 "organo": "Alcaldía del Ayuntamiento de Teresa de Cofrentes",
@@ -181906,7 +181910,9 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ai0daZl1GIO669JKq/vVEbKH6%2BB6fjNwFVnv8Nwj%2BvZPqbxt91OtO5yVD8u6XSyKqrTkf/1C3HeWq4CLrkm7DhC7rZI1tT8sC%2BmpRDmAOgMC1/zDIE0Kw/PWNnLS0Z0z",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aNwfmolT%2BkBq1DdmE7eaXg%3D%3D",
 "primera_deteccion": "2026-12-10",
-"cambios": []
+"cambios": [
+"2027-01-01: estado ADJ → RES"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18304629": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18304629",
@@ -193816,7 +193822,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21168418": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21168418",
-"actualizado": "2026-12-28T19:16:55Z",
+"actualizado": "2026-12-30T22:18:03Z",
 "estado": "PUB",
 "tipo": "3",
 "expediente": "EXP 26-173-25",
@@ -193830,18 +193836,18 @@
 "importe": 159436.36,
 "valor_estimado": 159436.36,
 "procedimiento": "9",
-"fecha_limite": "2027-01-10 23:59",
+"fecha_limite": "2027-01-19 23:59",
 "nuts": "ES618",
 "provincia_txt": "Sevilla",
 "municipio": "",
 "plazo_ejecucion": "2 meses",
 "clasificacion": [],
 "criterios": [
+"EQUIPOS DE TRABAJO ADSCRITOS A LA EJECUCIÓN 9",
+"SUMINISTRO ADICIONAL DE ELEMENTOS DE REPUESTO 15",
 "TÉCNICOS ESPECIALIZADOS EN FUSIÓN ADICIONALES 6",
 "AMPLIACIÓN DEL PLAZO DE GARANTÍA 9",
-"PROPOSICIÓN ECONÓMICA 61",
-"SUMINISTRO ADICIONAL DE ELEMENTOS DE REPUESTO 15",
-"EQUIPOS DE TRABAJO ADSCRITOS A LA EJECUCIÓN 9"
+"PROPOSICIÓN ECONÓMICA 61"
 ],
 "pct_jv": 0.0,
 "garantias": [
@@ -193853,7 +193859,9 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UCvpG73g5LkzBH1TdBBMSv7r7WtjiHTSyccO6ADuMRkvo25u%2BJf5xL4jXkzff2qA4YE6q76Q9GDHUIWTMkSurjQMnbh%2BvN5rclLKG61e5/WHAj0WEJrB5sP7amrh2jBD",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hLcxUL7vG5TLIx6q1oPaMg%3D%3D",
 "primera_deteccion": "2026-12-24",
-"cambios": []
+"cambios": [
+"2027-01-01: plazo 2027-01-10 23:59 → 2027-01-19 23:59"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193638": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193638",
@@ -197349,7 +197357,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21194377": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21194377",
-"actualizado": "2026-12-29T12:25:57Z",
+"actualizado": "2026-12-31T07:05:14Z",
 "estado": "PUB",
 "tipo": "3",
 "expediente": "582026104000",
@@ -199070,7 +199078,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593808": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593808",
-"actualizado": "2026-12-21T13:18:57Z",
+"actualizado": "2026-12-31T07:05:34Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "JA(CO)-7627 LOTE 4",
@@ -228199,7 +228207,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18181385": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18181385",
-"actualizado": "2026-12-30T11:45:42Z",
+"actualizado": "2026-12-31T08:00:00Z",
 "estado": "RES",
 "tipo": "3",
 "expediente": "38604/2025",
@@ -230044,8 +230052,8 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232748": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232748",
-"actualizado": "2026-12-30T11:52:02Z",
-"estado": "PRE",
+"actualizado": "2026-12-31T08:57:12Z",
+"estado": "PUB",
 "tipo": "3",
 "expediente": "2616/2026",
 "organo": "Comisión Ejecutiva de Gestión Integral del Agua de Huelva",
@@ -230053,8 +230061,8 @@
 "cpv": [
 "45000000",
 "50800000",
-"45231300",
 "45232410",
+"45231300",
 "45232150"
 ],
 "importe": 4876290.0,
@@ -230081,7 +230089,9 @@
 "url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=M1shPn4yVC6gfiv1hNaF2XN9NyqjYveRLn/Lrwwgi5b%2BQ3AZWuy2xBlYJBkB4iuP/06hnkgHPfYnpBKPBgGDixohSn9i6caVhr3TrKQaBONt/o8fNevwsujgRzaBbugn",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xiUwSKKtW3gUqXM96WStVA%3D%3D",
 "primera_deteccion": "2026-12-31",
-"cambios": []
+"cambios": [
+"2027-01-01: estado PRE → PUB"
+]
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232750": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232750",
@@ -230301,7 +230311,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16439912": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16439912",
-"actualizado": "2026-12-30T11:36:02Z",
+"actualizado": "2026-12-31T08:00:00Z",
 "estado": "RES",
 "tipo": "2",
 "expediente": "176/24",
@@ -230582,7 +230592,7 @@
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232837": {
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232837",
-"actualizado": "2026-12-30T10:58:37Z",
+"actualizado": "2026-12-31T08:00:00Z",
 "estado": "PRE",
 "tipo": "3",
 "expediente": "2027_009",
@@ -231470,6 +231480,373 @@
 "url_ppt": "",
 "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043650",
 "primera_deteccion": "2026-12-31",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241413": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241413",
+"actualizado": "2026-12-31T17:37:31Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "7059/2026",
+"organo": "Alcaldía del Ayuntamiento de Vegas del Genil",
+"objeto": "Redacción del proyecto, sutitucióndel césped artificial y renovación del sistema de riego en los campos municipales de fútbol \"El Molino\" y \"Las Peregrinas\" de Vegas del Genil.",
+"cpv": [
+"45236119",
+"71242000",
+"45236110",
+"45332000"
+],
+"importe": 383907.89,
+"valor_estimado": 383907.89,
+"procedimiento": "9",
+"fecha_limite": "2027-01-23 23:59",
+"nuts": "ES614",
+"provincia_txt": "Granada",
+"municipio": "",
+"plazo_ejecucion": "4 meses",
+"clasificacion": [],
+"criterios": [
+"Ampliación periodo de garantía de césped 10",
+"Oferta económica 20",
+"Reducción plazo de ejecución 7,5",
+"Acreditación experiencia especifica redactor proyecto 10",
+"Actuaciones de mantenimiento anual de césped 10",
+"reducción plazo entrega proyecto 7,5",
+"Memoria ´Técnica 25 (JV)",
+"Mejoras 10"
+],
+"pct_jv": 25.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=womdLMnmV6J0a44KG7QCcPdlx6G/j9AxEIC%2B6D155KbJP/kYVHxMYcjywvdH5EcnmModxD42/7N5mzGaod%2B6%2B6Q1qUOVKNCC5rMEYQ8NgEq1aXEvq3KHa/AEHgtDrQw0",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/PBJaiaujiWpr7qLweEq1%2BEAso8NjymcCG58A8r5X2VYflpYJ62kecE5T8Mj1sTwXMVv4KnwhjiNjrxjCT954%2BbCk4hIjT4gV85iiAGIQdTfdyQgZAdTm3EfcUAC7CJ6",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LeAt8aDn44Y%2FbjW6njtWLw%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241430": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241430",
+"actualizado": "2026-12-31T13:09:06Z",
+"estado": "PUB",
+"tipo": "1",
+"expediente": "122/2026",
+"organo": "Alcaldía del Ayuntamiento de Riba-roja de Túria",
+"objeto": "Contrato administrativo para el suministro, retirada e instalación del nuevo pavimento de césped artificial del estadio de fútbol Roberto Gil de Riba-roja de Túria, en régimen de arrendamiento, con opción de compra, por procedimiento abierto (Ctto122-2026)",
+"cpv": [
+"39293400",
+"45212200"
+],
+"importe": 252033.35,
+"valor_estimado": 254283.35,
+"procedimiento": "1",
+"fecha_limite": "2027-01-29 14:00",
+"nuts": "ES523",
+"provincia_txt": "Valencia/València",
+"municipio": "",
+"plazo_ejecucion": "60 meses",
+"clasificacion": [],
+"criterios": [
+"Mejora precio 39",
+"Plazo ejecución instalación 10",
+"Criterios cualitativos 51"
+],
+"pct_jv": 0.0,
+"garantias": [],
+"revision_precios": "No aplica.",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KZ/SQf9vmxmasLFlnTJkYFsdCFBdMbA7rBtRc1wHy%2BONjcxGgkjzyPu/fn6wO%2BNQNIg4g2d4kWdjgveNNAYq%2Bt9kDPX6jeL/isKhHS3dvKfVTD3T98KC0nSgQFM0q%2B5s",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=87Egb0QjuMjAd3LRQWH1nygz5wBAORXxpXzENN0s0KTU2gDN0LbvIvSpEwbC9Zi1fky3brwLjxhQwtGoBJQqH%2BwCW5vlXBCPUbo4BqMU5aF7QB3HKyQaFUExmUVQCerk",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ReLKIrOTWkFVq4S9zvaQpQ%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19111157": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19111157",
+"actualizado": "2026-12-31T11:42:32Z",
+"estado": "RES",
+"tipo": "3",
+"expediente": "2025-0123",
+"organo": "Consejo de Administración de la Empresa Municipal de Transportes de Valencia, S.A.U.",
+"objeto": "Contratación de la ejecución material de las obras del proyecto de ejecución, seguridad y salud y gestión de residuos necesarias para acometer la remodelación del anillo de PCI exterior del Depósito de San Isidro de la EMT de Valencia, de la instalación del sistema de alarma y del mantenimiento preventivo y correctivo de las instalaciones de PCI de San Isidro durante 4 años",
+"cpv": [
+"45343200",
+"51700000",
+"50413200"
+],
+"importe": 747745.5,
+"valor_estimado": 747745.5,
+"procedimiento": "1",
+"fecha_limite": "2026-03-11 15:00",
+"nuts": "ES523",
+"provincia_txt": "Valencia/València",
+"municipio": "",
+"plazo_ejecucion": "5 años",
+"clasificacion": [
+"K9-3"
+],
+"criterios": [
+"PRECIO DEL MANTENIMIENTO PREVENTIVO: DE 0 A 10 PUNTOS 10",
+"PROPUESTA DE PLANIFICACIÓN DE LA EJECUCIÓN MATERIAL DE LAS OBRAS: de 0 a 5 PUNTOS. 5 (JV)",
+"PLAZO DE EJECUCIÓN Y ENTREGA DE LAS OBRAS E INSTALACIÓN DEL SISTEMA DE ALARMA: DE 0 A 4 PUNTOS 4",
+"PRECIO DE LA EJECUCIÓN MATERIAL DE LAS OBRAS E INSTALACIÓN DEL SISTEMA DE ALARMA: DE 0 A 51 PUNTOS 51",
+"PRECIO DEL SERVICIO DE MANTENIMIENTO CORRECTIVO “24 HORAS”: DE 0 A 1 PUNTOS 1",
+"MEDIOS HUMANOS Y MATERIALES ASIGNADOS A LOS SERVICIOS DE MANTENIMIENTO: DE 0 A 7,5 PUNTOS 7,5 (JV)",
+"ORGANIZACIÓN DEL TRABAJO DE MANTENIMIENTO: DE 0 A 5 PUNTOS 5 (JV)",
+"ADECUACIÓN DE LA OFERTA (PARTIDAS PRESUPUESTADAS DE LAS OBRAS) AL PROYECTO DE EJECUCIÓN: de 0 a 5 PUNTOS 5 (JV)",
+"PRECIO DEL SERVICIO DE MANTENIMIENTO CORRECTIVO EN HORA ORDINARIA: DE 0 A 4 PUNTOS 4",
+"APTITUDES PERSONALES DEL EQUIPO HUMANO: DE 0 A 7,5 PUNTOS 7,5 (JV)"
+],
+"pct_jv": 30.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xFga8Kn209j2iNiHHbVhhzFmtpJCGpae/rGCBLu6hzaeU1yslqMdvIt4OPCezm6fpadjxFW9WLHHgy9ZaxO3A7BuLwZukikxaOtS54QW9YEC1/zDIE0Kw/PWNnLS0Z0z",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=83oVTpRmxiO/2TL2JyZDXtUCNaLtFyVTbGS2XiRFqS6g/hhy1tV%2BeXIeTbB9%2Bl%2BXTYbqnjva6v%2Ba0%2BeQUFEYpjaIJ9dDoZv8NPju5vwXWpeCx2e6p7hqtlp2aFupgHMr",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SPTuKgvssyG5HQrHoP3G5A%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241446": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241446",
+"actualizado": "2026-12-31T11:41:35Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "1916/2026",
+"organo": "Pleno del Ayuntamiento de Herrera",
+"objeto": "Reforma Funcional y Mejora de la Accesibilidad y Ampliación en la Residencia Municipal de Mayores -Miguel Molinero Martín-. Herrera (Sevilla).",
+"cpv": [
+"45215212"
+],
+"importe": 981953.07,
+"valor_estimado": 981953.07,
+"procedimiento": "9",
+"fecha_limite": "2027-01-20 14:00",
+"nuts": "ES618",
+"provincia_txt": "Sevilla",
+"municipio": "Herrera",
+"plazo_ejecucion": "12 meses",
+"clasificacion": [
+"C*-4"
+],
+"criterios": [
+"Oferta económica 80",
+"Ampliación del plazo de garantía 20"
+],
+"pct_jv": 0.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=G50VAHxpygDh/5oZlvbpDe1CwKLwiqLwcL88J4IK1KPdpnKM0md64c52rVe9La8ZSVP3UP7NO7clXtcrVByG/M6tW4EdcvO0wKRVAy7SW4h45ClyWkoJ44mKM70IFcOu",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EgLaMhtXMxlcemiOsi05%2B7RXNrsJVaycAQRUxAWjAb8yk5oFKeTiPcyud37Q1TbCTGDVihscMSI4ptaaKYxe3AGvE5F%2BVmcudy5rVCb4iMZJOVDbGCDM%2BMigrvuVS7Rv",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Bcq8alcM20asNfRW6APEDw%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241500": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241500",
+"actualizado": "2026-12-31T08:58:44Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "08/26.-Obra",
+"organo": "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
+"objeto": "Obra \"Casa Consistorial, Plaza de la Constitución y espacios adyacentes de Roquetas de Mar\".",
+"cpv": [
+"45000000",
+"45213150",
+"45210000"
+],
+"importe": 13270745.28,
+"valor_estimado": 14597819.81,
+"procedimiento": "1",
+"fecha_limite": "2027-02-15 23:59",
+"nuts": "ES611",
+"provincia_txt": "Almería",
+"municipio": "",
+"plazo_ejecucion": "32 meses",
+"clasificacion": [
+"C2-5"
+],
+"criterios": [
+"Cálculo de la huella de carbono de la obra 2",
+"Economía circular 1",
+"Precio 40",
+"Análisis del Proyecto de Ejecución 30 (JV)",
+"Plan de calidad y actuaciones ambientales 5 (JV)",
+"Servicios afectados y movilidad 4 (JV)",
+"Otros criterios de calidad. Medidas de ejecución 5",
+"Mayor plazo de garantía 5",
+"Organización de la obra 6 (JV)",
+"Ensayos, análisis e informes específicos (art. 145 del RGLCAP) 2"
+],
+"pct_jv": 45.0,
+"garantias": [],
+"revision_precios": "Fórmula tipo 821 del Real Decreto 1359/2011, de 7 de octubre",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WjjAyJkMvHyKId6xHFAckQarkUEhayJIJ6JmnRRHVPy0jeRgbFQ724/modI4HRx7QTYSsJQJ7Xm/r8aSLWr/8qVTX95dPHKOS26Rin5ItgGCx2e6p7hqtlp2aFupgHMr",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EgPARHVaz6EvZBtYI20DdRhov3qI88QCdGwWckbjMu16oVJCsVvp1xGO7%2BuSjZLlRY1gO49mt%2B%2BDEbM6U9s9JQwqfGmaj%2B3IWyhLb/Kj5r0//q7NB2iMZvNyf0xrJmjt",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GanYx9GUf0Z%2FP7lJ7Fu0SA%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241535": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241535",
+"actualizado": "2026-12-31T07:01:05Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "3064/2026",
+"organo": "Junta de Gobierno Local del Ayuntamiento de Albuñol",
+"objeto": "obras correspondientes: \"Reparación de pavimentación y acerados y dotación de red evacuación de aguas pluviales en Cl Instituto de Albuñol, C/ Ctra del Visillo para prevenir riesgos de inundación\" en el municipio de Albuñol.",
+"cpv": [
+"45233252",
+"45232130"
+],
+"importe": 172370.98,
+"valor_estimado": 172370.98,
+"procedimiento": "9",
+"fecha_limite": "2027-01-20 23:59",
+"nuts": "ES614",
+"provincia_txt": "Granada",
+"municipio": "Albuñol",
+"plazo_ejecucion": "3 meses",
+"clasificacion": [],
+"criterios": [
+"Reducción plazo de Ejecución 20",
+"Oferta economica 80"
+],
+"pct_jv": 0.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xkY4GXh6rNRbP4Z9aJTRaOs/umowY2xiws7343MDyiPuX6QFzzz4ThW7NuVa5K6ZIzCdUuMCW9wxa9QGTwD7fNnXLcZ0vYdwV3NdxFXUyY%2BCx2e6p7hqtlp2aFupgHMr",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LavPlqM38u5zpdu3GWdIyi6SloAQSLNquK5840AbO%2Bikc2CsyPATmKL10EhvX6jt%2B61BwWfE8ojw5qtgF9VZWcchWTgS02O4s4lbCygQoUpt/o8fNevwsujgRzaBbugn",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GjL61DygwlQeIBJRHQiPkQ%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241538": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241538",
+"actualizado": "2026-12-31T06:56:13Z",
+"estado": "PUB",
+"tipo": "1",
+"expediente": "P4103200D-2026/000016-PCAB",
+"organo": "Alcaldía del Ayuntamiento de Cazalla de la Sierra",
+"objeto": "Limpieza de imbornales y encalado de paramentos de espacios público ¿ PFOEA2026",
+"cpv": [
+"44110000",
+"44115210",
+"44000000",
+"45330000",
+"43210000",
+"65111000"
+],
+"importe": 7075.0,
+"valor_estimado": 7075.0,
+"procedimiento": "14",
+"fecha_limite": "2027-01-15 15:00",
+"nuts": "ES618",
+"provincia_txt": "",
+"municipio": "",
+"plazo_ejecucion": "6 meses",
+"clasificacion": [],
+"criterios": [
+"Aspecto Económico (precio) [1] 60",
+"Plazo de Entrega [2] 40"
+],
+"pct_jv": 0.0,
+"garantias": [],
+"revision_precios": "",
+"lotes": 7,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/7MIDU/htOuJjTJr/weaglbrUPhDBkms6xgUud/pm5gef/K3h7zFkxTLot8MU/74Lij7adl/ZfpzJkw5GFqnWIscmt/E8hOpK4LB84CCahd45ClyWkoJ44mKM70IFcOu",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xJX0TwoRvcMxw//45lD93CffixngTOEHMKL0ymvkFlcffJsEJ%2BxtBPQgBIPFB/lUQUjVc5QCtuTZMgjP4Sgg6105MSL1osYeE6BmwcrbBHX6CYyL7SIrUOBFfNf52ZqA",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AYrLkULgmfTXOjazN1Dw9Q%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241550": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241550",
+"actualizado": "2026-12-30T22:32:00Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "2026CONTRA0000129",
+"organo": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+"objeto": "Obras de abastecimiento de agua necesarias para completar las obras de reurbanización proyectadas dentro del Programa de Fomento de Empleo Agrario correspondiente al ejercicio 2026,",
+"cpv": [
+"45232150",
+"45231300",
+"45232151",
+"44162500",
+"45232100"
+],
+"importe": 146565.93,
+"valor_estimado": 161222.52,
+"procedimiento": "9",
+"fecha_limite": "2027-01-19 23:59",
+"nuts": "ES617",
+"provincia_txt": "Málaga",
+"municipio": "",
+"plazo_ejecucion": "9 meses",
+"clasificacion": [],
+"criterios": [
+"MENOR OFERTA ECONOMICA 100"
+],
+"pct_jv": 0.0,
+"garantias": [
+"definitiva 5%"
+],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mO78gqCSzwKOj2s7EHdlau9%2BtLXfsvj6GYxegkc2E4JSKiiNGzUXHfosrXajb%2BV9QC5l41MOEiWYU2ZzVfcmDvXFmkPimpIAA3QHCYreyfNt/o8fNevwsujgRzaBbugn",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8Ur%2BBoNYWKyQttow86G%2BQe5pMu2Yiu7Rk3gl51uW8Ass4xGcjsD1VENsTx72nGa0tKvmz%2B8HnERNCqcow4Oi0nJU1NidU2mldbxrxTFTPo/6CYyL7SIrUOBFfNf52ZqA",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3nAAt5G9vRKzz8fXU2i3eQ%3D%3D",
+"primera_deteccion": "2027-01-01",
+"cambios": []
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241561": {
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241561",
+"actualizado": "2026-12-30T20:28:28Z",
+"estado": "PUB",
+"tipo": "3",
+"expediente": "18048/2026",
+"organo": "Alcaldía del Ayuntamiento de Níjar",
+"objeto": "Parque infantil y aparcamiento en la Calle Isabel La Católica, Campohermoso, T.M. de Níjar (Almería)",
+"cpv": [
+"45236210",
+"45112710",
+"45233222",
+"37535200",
+"45223300"
+],
+"importe": 97409.9,
+"valor_estimado": 97409.9,
+"procedimiento": "9",
+"fecha_limite": "2027-01-19 23:59",
+"nuts": "ES611",
+"provincia_txt": "Almería",
+"municipio": "",
+"plazo_ejecucion": "3 meses",
+"clasificacion": [],
+"criterios": [
+"OFERTA ECONÓMICA 50",
+"REDUCCIÓN DE PLAZO 25",
+"OFERTA TÉCNICA 25 (JV)"
+],
+"pct_jv": 25.0,
+"garantias": [],
+"revision_precios": "",
+"lotes": 0,
+"url_pcap": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YLpqWS0dVbPw6clbEoSAEvWViOG644En%2BaYzxqgPy58iCUscba3hjykkyTRC0vG0zaTaG1WgaCSpC09FZpG7342j4HrrshCh5IW2AtVFGxd7QB3HKyQaFUExmUVQCerk",
+"url_ppt": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=oFv%2B9U0jWvN4X4%2BaJK0VV%2B09j8L2wAK/YRI%2Bz1fS482We1CvNQMI1OhoKGWrseaCdgcQKYJO0w6QBDUeHSGQl9xoBqowCS/D2F0hIXTng3vfdyQgZAdTm3EfcUAC7CJ6",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PQPzSVZjGv9VkTabT%2FRM8A%3D%3D",
+"primera_deteccion": "2027-01-01",
 "cambios": []
 }
 },
@@ -251897,7 +252274,671 @@
 "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8408245": [
 "2026-12-30T05:00:07Z",
 "CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241501": [
+"2026-12-31T09:39:27Z",
+"ANULADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/12130370": [
+"2026-12-31T23:03:15Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3624087": [
+"2026-12-31T23:03:06Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8943628": [
+"2026-12-31T23:03:06Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8838661": [
+"2026-12-31T23:02:52Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8866432": [
+"2026-12-31T23:02:51Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/11955025": [
+"2026-12-31T23:02:42Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8838669": [
+"2026-12-31T23:02:39Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8726218": [
+"2026-12-31T23:02:34Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2136300": [
+"2026-12-31T23:02:30Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6391657": [
+"2026-12-31T23:02:29Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6328672": [
+"2026-12-31T23:02:26Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8313003": [
+"2026-12-31T23:02:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5502081": [
+"2026-12-31T23:02:15Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/12130357": [
+"2026-12-31T23:02:10Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8389360": [
+"2026-12-31T23:02:05Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8540076": [
+"2026-12-31T23:02:04Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3820119": [
+"2026-12-31T23:02:01Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2684830": [
+"2026-12-31T23:01:58Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/12024255": [
+"2026-12-31T23:01:42Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8276485": [
+"2026-12-31T23:01:42Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5941615": [
+"2026-12-31T23:01:39Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7924381": [
+"2026-12-31T23:01:38Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6210797": [
+"2026-12-31T23:01:32Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3999601": [
+"2026-12-31T23:01:30Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7831094": [
+"2026-12-31T23:01:24Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8494872": [
+"2026-12-31T23:01:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6879332": [
+"2026-12-31T23:01:15Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2923781": [
+"2026-12-31T23:01:12Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8366077": [
+"2026-12-31T23:01:12Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2003461": [
+"2026-12-31T23:01:08Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7057613": [
+"2026-12-31T23:01:02Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7674445": [
+"2026-12-31T23:00:59Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8251890": [
+"2026-12-31T23:00:55Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7650570": [
+"2026-12-31T23:00:44Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4166598": [
+"2026-12-31T23:00:35Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6844167": [
+"2026-12-31T23:00:23Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3543531": [
+"2026-12-31T23:00:14Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7261675": [
+"2026-12-31T23:00:11Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/11870233": [
+"2026-12-31T23:00:08Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2314479": [
+"2026-12-31T23:00:02Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3476866": [
+"2026-12-31T17:03:42Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2861436": [
+"2026-12-31T17:03:41Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7643944": [
+"2026-12-31T17:03:37Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8226088": [
+"2026-12-31T17:03:36Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5761649": [
+"2026-12-31T17:03:34Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8540085": [
+"2026-12-31T17:03:32Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7853157": [
+"2026-12-31T17:03:29Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/1960472": [
+"2026-12-31T17:03:27Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4180606": [
+"2026-12-31T17:03:13Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4483045": [
+"2026-12-31T17:03:11Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4386756": [
+"2026-12-31T17:03:09Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2136302": [
+"2026-12-31T17:03:01Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6061034": [
+"2026-12-31T17:02:37Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8593155": [
+"2026-12-31T17:02:22Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/1988227": [
+"2026-12-31T17:02:18Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3652508": [
+"2026-12-31T17:02:07Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7793304": [
+"2026-12-31T17:02:06Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8444900": [
+"2026-12-31T17:02:04Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8876572": [
+"2026-12-31T17:01:58Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6717264": [
+"2026-12-31T17:01:52Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8650667": [
+"2026-12-31T17:01:48Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/1999247": [
+"2026-12-31T17:01:46Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7261720": [
+"2026-12-31T17:01:43Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6961850": [
+"2026-12-31T17:01:35Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4094811": [
+"2026-12-31T17:01:27Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3652327": [
+"2026-12-31T17:01:25Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8597326": [
+"2026-12-31T17:01:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2948132": [
+"2026-12-31T17:01:15Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7285392": [
+"2026-12-31T17:01:11Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7377871": [
+"2026-12-31T17:00:42Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2728266": [
+"2026-12-31T17:00:34Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3744142": [
+"2026-12-31T17:00:22Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8433130": [
+"2026-12-31T17:00:16Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3288344": [
+"2026-12-31T17:00:07Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/11839959": [
+"2026-12-31T17:00:03Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8838705": [
+"2026-12-31T11:05:31Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4240743": [
+"2026-12-31T11:05:26Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6910300": [
+"2026-12-31T11:05:25Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8187161": [
+"2026-12-31T11:05:14Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7707969": [
+"2026-12-31T11:04:56Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3470224": [
+"2026-12-31T11:04:53Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2621998": [
+"2026-12-31T11:04:35Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3693534": [
+"2026-12-31T11:04:31Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3577531": [
+"2026-12-31T11:04:26Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6763247": [
+"2026-12-31T11:04:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8978849": [
+"2026-12-31T11:04:20Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3871177": [
+"2026-12-31T11:04:10Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7014999": [
+"2026-12-31T11:04:07Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7737109": [
+"2026-12-31T11:03:20Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6834889": [
+"2026-12-31T11:03:16Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8553822": [
+"2026-12-31T11:03:11Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8306347": [
+"2026-12-31T11:03:06Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8699980": [
+"2026-12-31T11:02:55Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6910318": [
+"2026-12-31T11:02:47Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2073226": [
+"2026-12-31T11:02:43Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3652333": [
+"2026-12-31T11:02:38Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2965336": [
+"2026-12-31T11:02:25Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8488635": [
+"2026-12-31T11:02:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7291531": [
+"2026-12-31T11:02:08Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8851061": [
+"2026-12-31T11:01:57Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2974126": [
+"2026-12-31T11:01:49Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7101836": [
+"2026-12-31T11:01:36Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8396551": [
+"2026-12-31T11:01:32Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3507947": [
+"2026-12-31T11:01:28Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8330160": [
+"2026-12-31T11:01:16Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3507941": [
+"2026-12-31T11:01:15Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8503508": [
+"2026-12-31T11:01:13Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5458242": [
+"2026-12-31T11:01:10Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8838658": [
+"2026-12-31T11:00:50Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8291724": [
+"2026-12-31T11:00:45Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5452190": [
+"2026-12-31T11:00:36Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5672179": [
+"2026-12-31T11:00:29Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3693532": [
+"2026-12-31T11:00:26Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6195436": [
+"2026-12-31T11:00:08Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6624935": [
+"2026-12-31T05:09:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7443379": [
+"2026-12-31T05:09:17Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/1993012": [
+"2026-12-31T05:09:13Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7744309": [
+"2026-12-31T05:09:11Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5619757": [
+"2026-12-31T05:09:07Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2766858": [
+"2026-12-31T05:08:54Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/12873366": [
+"2026-12-31T05:08:48Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8718151": [
+"2026-12-31T05:08:44Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8953909": [
+"2026-12-31T05:08:39Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3523230": [
+"2026-12-31T05:08:33Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2037922": [
+"2026-12-31T05:08:32Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3805903": [
+"2026-12-31T05:08:23Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2974233": [
+"2026-12-31T05:08:21Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/5576645": [
+"2026-12-31T05:08:13Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3687710": [
+"2026-12-31T05:08:07Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8111609": [
+"2026-12-31T05:08:05Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7128800": [
+"2026-12-31T05:07:59Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8512395": [
+"2026-12-31T05:07:48Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4374598": [
+"2026-12-31T05:07:24Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6763280": [
+"2026-12-31T05:06:58Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3341069": [
+"2026-12-31T05:06:57Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8503380": [
+"2026-12-31T05:06:28Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2569841": [
+"2026-12-31T05:06:10Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7959606": [
+"2026-12-31T05:06:00Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7091958": [
+"2026-12-31T05:05:41Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4488367": [
+"2026-12-31T05:05:35Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8007429": [
+"2026-12-31T05:05:32Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2513481": [
+"2026-12-31T05:05:03Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8791355": [
+"2026-12-31T05:05:01Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6272106": [
+"2026-12-31T05:04:46Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7193990": [
+"2026-12-31T05:04:34Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6844166": [
+"2026-12-31T05:04:30Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6181050": [
+"2026-12-31T05:04:22Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2335780": [
+"2026-12-31T05:04:08Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/9007944": [
+"2026-12-31T05:03:54Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6890574": [
+"2026-12-31T05:03:50Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7207885": [
+"2026-12-31T05:03:39Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3788833": [
+"2026-12-31T05:03:30Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3597996": [
+"2026-12-31T05:02:48Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7176118": [
+"2026-12-31T05:02:43Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7236808": [
+"2026-12-31T05:02:08Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4474785": [
+"2026-12-31T05:01:58Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/2014187": [
+"2026-12-31T05:01:44Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4216940": [
+"2026-12-31T05:01:33Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/3288354": [
+"2026-12-31T05:01:22Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4335624": [
+"2026-12-31T05:01:20Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/8343472": [
+"2026-12-31T05:01:11Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/6671815": [
+"2026-12-31T05:01:05Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7423078": [
+"2026-12-31T05:00:49Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/4046970": [
+"2026-12-31T05:00:35Z",
+"CERRADA"
+],
+"https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/7815959": [
+"2026-12-31T05:00:32Z",
+"CERRADA"
 ]
 },
-"ultima_sincronizacion_agregadas": "2026-12-31T01:11:44Z"
+"ultima_sincronizacion_agregadas": "2027-01-01T00:00:14Z"
 }
